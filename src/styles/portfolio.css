@@ -618,13 +618,41 @@ h2 {
 
 .proj {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 56px 60px;
-  margin-top: 70px;
+  gap: 56px 40px;
+  margin-top: 60px;
+  align-items: start;
 }
 
-.proj article:nth-child(even) {
-  margin-top: 90px;
+.proj.all-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.proj.two-column-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.proj.web-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.proj.all-grid .web-project {
+  grid-column: 1 / -1;
+}
+
+.proj .project-card {
+  width: 100%;
+  min-width: 0;
+  margin-top: 0;
+}
+
+.proj .pv {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+}
+
+.proj.web-grid .pv,
+.proj.all-grid .web-project .pv {
+  aspect-ratio: 21 / 9;
 }
 
 .pv {
@@ -978,10 +1006,6 @@ footer {
   color: #050605;
 }
 
-.proj article.h {
-  display: none;
-}
-
 .tagx {
   display: block;
   font-size: 12px;
@@ -1228,7 +1252,6 @@ select {
 
   .about,
   .ct,
-  .proj,
   .edu {
     grid-template-columns: 1fr;
     gap: 56px;
@@ -1252,14 +1275,6 @@ select {
 
   .grid3 .card:nth-child(2),
   .edu .card:nth-child(2) {
-    margin-top: 0;
-  }
-
-  .proj {
-    gap: 50px;
-  }
-
-  .proj article:nth-child(even) {
     margin-top: 0;
   }
 
@@ -1472,14 +1487,6 @@ h1 {
   }
 }
 
-.proj article:first-child {
-  grid-column: 1 / -1;
-}
-
-.proj article:first-child .pv {
-  aspect-ratio: 21/9;
-}
-
 .proj article:hover .pv {
   border-color: var(--lav);
 }
@@ -1605,10 +1612,6 @@ option {
 
   .art .pic {
     width: 40%;
-  }
-
-  .proj article:first-child .pv {
-    aspect-ratio: 16/10;
   }
 
   .band {
@@ -1876,5 +1879,46 @@ option {
     font: 700 32px Space Grotesk, sans-serif;
     letter-spacing: -.02em;
     text-transform: none;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .proj {
+    gap: 32px 12px;
+  }
+
+  .proj .pt {
+    gap: 8px;
+  }
+
+  .proj .pt h3 {
+    font-size: clamp(14px, 4vw, 20px);
+  }
+
+  .proj .pt p {
+    font-size: 12px;
+  }
+
+  .proj .tagx {
+    font-size: 9px;
+  }
+
+  .proj .tags {
+    gap: 5px;
+  }
+
+  .proj .tags span {
+    font-size: 10px;
+    padding: 3px 7px;
+  }
+
+  .proj .pl {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .proj .arr {
+    font-size: 17px;
   }
 }

@@ -21,7 +21,7 @@ function Preview({ type, tone }) {
   );
 }
 
-export default function ProjectCard({ project, hidden = false }) {
+export default function ProjectCard({ project }) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -51,7 +51,13 @@ export default function ProjectCard({ project, hidden = false }) {
   }, []);
 
   return (
-    <article ref={ref} className={`rv${hidden ? " h" : ""}`}>
+    <article
+      ref={ref}
+      className={`rv project-card ${project.categories.includes("web")
+          ? "web-project"
+          : "mobile-project"
+        }`}
+    >
       <Preview type={project.preview} tone={project.tone} />
       <div className="pt">
         <div>

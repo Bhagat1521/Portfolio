@@ -47,7 +47,7 @@ export const skillCategories = [
     title: "Backend & APIs",
     text: "Server logic and dependable API work.",
     icon: "api",
-    tags: ["Python", "Django", "Node.js", "REST APIs", "Axios", "Error handling"],
+    tags: ["Node.js", "REST APIs", "Axios", "Error handling"],
   },
   {
     title: "Tools & Workflow",
