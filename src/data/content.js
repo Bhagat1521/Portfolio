@@ -2,70 +2,70 @@ export const about = {
   label: "01 / About",
   title: "Building meaningful digital experiences.",
   paragraphs: [
-    "I’m a software developer at eHealth Tech Systems, shipping React Native apps for the healthcare space. I started as a full stack intern and moved into a full-time role within three months. I care about readable code, predictable state and interfaces people can trust.",
-    "I’m Bhagat Shinde, a Software Developer passionate about reliable, intuitive, high-performance applications. I approach problems by understanding the requirement first, then building simple, testable pieces. I’m especially interested in mobile applications, modern web technologies and system integrations.",
+    "I'm a Software Developer currently working on production-grade healthcare mobile applications using React Native, JavaScript, and TypeScript. My work involves developing mobile features, integrating backend APIs, managing application state, and connecting applications with external devices and SDKs.",
+    "I'm Bhagat Shinde, passionate about building reliable, intuitive, and high-performance applications. I enjoy understanding requirements, developing reusable components, solving technical challenges, and improving application performance. Alongside my professional work, I'm also building full-stack applications using React, Node.js, Express.js, and MongoDB."
   ],
   stats: [
-    { value: "2", label: "Roles at eHealth Tech Systems" },
-    { value: "5", label: "Skill areas" },
+    { value: "1+", label: "Years of professional experience" },
+    { value: "2", label: "Professional roles" },
   ],
 };
 
 export const values = [
   {
     title: "Clean & Maintainable Code",
-    text: "Readable structure and predictable state that teammates can extend.",
+    text: "Writing structured, reusable, and readable code that is easier to maintain and extend.",
   },
   {
     title: "Performance-Focused Development",
-    text: "Attention to speed and stability on real devices.",
+    text: "Improving application speed, stability, and responsiveness through practical optimization.",
   },
   {
     title: "User-Centered Experiences",
-    text: "Interfaces that stay clear and easy to use.",
+    text: "Building intuitive interfaces and workflows that make applications simple to use.",
   },
   {
     title: "Reliable API & Device Integrations",
-    text: "Careful handling of APIs, errors and hardware connections.",
+    text: "Connecting applications with backend services, Bluetooth devices, and third-party SDKs.",
   },
 ];
 
 export const skillCategories = [
   {
     title: "Mobile Development",
-    text: "Cross-platform apps with a focus on Android.",
+    text: "Building cross-platform mobile applications with a focus on Android.",
     icon: "phone",
-    tags: ["React Native", "JavaScript", "React Navigation", "Redux Toolkit", "Android", "Firebase"],
+    tags: ["React Native", "JavaScript", "TypeScript", "React Navigation", "Redux Toolkit", "Android"],
   },
   {
     title: "Web Development",
-    text: "Responsive interfaces with clean components.",
+    text: "Developing responsive web applications with reusable components.",
     icon: "web",
-    tags: ["React", "JavaScript", "TypeScript", "HTML5", "CSS3", "Responsive UI"],
+    tags: ["React", "JavaScript", "HTML5", "CSS3", "React Router", "Responsive UI"],
   },
   {
     title: "Backend & APIs",
-    text: "Server logic and dependable API work.",
+    text: "Developing backend services and integrating REST APIs.",
     icon: "api",
-    tags: ["Node.js", "REST APIs", "Axios", "Error handling"],
+    tags: ["Node.js", "Express.js", "REST APIs", "Axios", "JWT Authentication"],
   },
   {
-    title: "Tools & Workflow",
-    text: "Everyday tools for building and shipping.",
+    title: "Database & State Management",
+    text: "Managing application data and maintaining predictable application state.",
     icon: "tools",
-    tags: ["Git", "GitHub", "Postman", "Figma", "Android Studio"],
+    tags: ["Redux Toolkit", "MongoDB", "PostgreSQL", "SQLite", "AsyncStorage"],
   },
   {
     title: "Advanced Integrations",
-    text: "Connecting app to devices and services.",
+    text: "Connecting mobile applications with external devices and native SDKs.",
     icon: "integrations",
-    tags: ["Bluetooth Low Energy", "Hardware integrations", "QR scanning", "Third-party SDKs", "Optimization"],
+    tags: ["Bluetooth Low Energy", "Kotlin", "Android Native Modules", "Medical Device SDKs", "QR Scanning"],
   },
   {
     title: "Development Workflow",
-    text: "How I take work from idea to release.",
+    text: "Taking application features from requirements through implementation and release.",
     icon: "workflow",
-    tags: ["Plan", "Build", "Test", "Optimize", "Deliver"],
+    tags: ["Requirement Analysis", "Development", "Testing", "Debugging", "Optimization", "Deployment"],
     arrows: true,
   },
 ];
@@ -73,34 +73,35 @@ export const skillCategories = [
 export const experience = [
   {
     title: "Software Developer",
-    company: "eHealth Tech Systems",
+    company: "",
     dates: "Nov 2025 – Present",
-    meta: "eHealth Tech Systems · Nov 2025 – Present",
+    meta: "Nov 2025 – Present",
     bullets: [
-      "Developing and maintaining production-grade healthcare mobile applications using React Native, TypeScript, Redux Toolkit, and RESTful APIs for patient-facing platforms and partner applications",
-      "Architecting scalable, reusable mobile UI components and implementing responsive cross-platform interfaces optimized for Android devices",
-      "Integrating backend services using Node.js, Express.js, and PostgreSQL to support complex healthcare workflows including patient management, appointment scheduling, and clinical data processing",
-      "Implementing JWT-based authentication and role-based authorization systems with secure session management and token refresh mechanisms",
-      "Optimized React Native application performance by reducing unnecessary API calls, improving state reuse, and implementing lazy loading for heavy screens.",
-      "Developing workflow-driven features including patient onboarding, profile management, booking systems, status tracking, and reporting modules with real-time data synchronization",
-      "Building validation frameworks and error handling mechanisms ensuring robust data processing across multiple healthcare products",
-      "Collaborating with cross-functional teams including frontend, backend, QA, and product stakeholders to deliver features, resolve production issues, and maintain application stability",
-      "Conducting code reviews, writing comprehensive tests, participating in deployment processes, and contributing to continuous engineering improvements",
+      "Developing and maintaining production-grade healthcare mobile applications using React Native, JavaScript, TypeScript, and Redux Toolkit.",
+      "Building reusable mobile components and implementing workflows for patient registration, profile management, lab bookings, preventive health checkups, and reporting.",
+      "Integrating REST APIs using Axios and managing application data through Redux Toolkit.",
+      "Implementing authentication workflows, form validation, API error handling, and secure session management.",
+      "Integrating healthcare devices and external SDKs, including Bluetooth Low Energy devices, ECG, spirometer, and QR scanning workflows.",
+      "Working with Kotlin and Android native modules to integrate native SDKs into React Native applications.",
+      "Improving application performance through API call optimization, data caching, state reuse, and efficient screen rendering.",
+      "Working on offline application capabilities using SQLite and local data storage with future synchronization support.",
+      "Collaborating with development and QA teams to troubleshoot issues, test features, and maintain application stability.",
     ],
-    tags: ["React Native", "TypeScript", "Redux Toolkit", "REST APIs", "JWT", "PostgreSQL"],
+    tags: ["React Native", "JavaScript", "TypeScript", "Redux Toolkit", "REST APIs", "BLE", "SQLite", "Kotlin"],
   },
   {
     title: "Full Stack Developer Intern",
-    company: "eHealth Tech Systems",
+    company: "",
     dates: "Aug 2025 – Oct 2025",
-    meta: "eHealth Tech Systems · Aug 2025 – Oct 2025",
+    meta: "Aug 2025 – Oct 2025",
     bullets: [
-      "Developed and consumed RESTful APIs for user and data management systems implementing CRUD operations and backend validation",
-      "Assisted in frontend and backend feature development using modern web technologies and frameworks",
-      "Participated in debugging, testing, and deployment processes for production applications",
-      "Gained practical exposure to software development lifecycle and collaborative Agile development practices",
+      "Developed and integrated RESTful APIs for user and data management.",
+      "Worked on frontend and backend features using modern JavaScript technologies.",
+      "Implemented CRUD operations, backend validation, and API integrations.",
+      "Participated in debugging, testing, and application deployment.",
+      "Gained practical experience with collaborative development and software development lifecycle practices.",
     ],
-    tags: ["REST APIs", "CRUD", "Full stack", "Agile"],
+    tags: ["JavaScript", "React", "Node.js", "REST APIs", "CRUD", "Full Stack"],
   },
 ];
 
