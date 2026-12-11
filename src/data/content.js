@@ -57,7 +57,7 @@ export const skillCategories = [
   },
   {
     title: "Advanced Integrations",
-    text: "Connecting apps to devices and services.",
+    text: "Connecting app to devices and services.",
     icon: "integrations",
     tags: ["Bluetooth Low Energy", "Hardware integrations", "QR scanning", "Third-party SDKs", "Optimization"],
   },

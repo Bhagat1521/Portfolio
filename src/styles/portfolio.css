@@ -410,7 +410,7 @@ h2 {
   border-radius: 6px;
 }
 
-.frame > div {
+.frame>div {
   position: absolute;
   inset: 0;
   background: linear-gradient(160deg, #050605, #101510);
@@ -420,7 +420,7 @@ h2 {
   overflow: hidden;
 }
 
-.frame > div:before {
+.frame>div:before {
   content: "BS";
   position: absolute;
   right: -10px;
@@ -1131,8 +1131,54 @@ footer {
 
 .gal {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gal .gallery-item,
+.gal .pv {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  padding: 0 !important;
+  margin: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+/* Make screenshot fill the complete gallery card */
+
+.gal .gallery-image-button {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0;
+  background: transparent;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.gal .gallery-image-button img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center;
+  padding: 0 !important;
+  margin: 0 !important;
+  transition: transform 0.4s ease;
+}
+
+.gal .gallery-item:hover .gallery-image-button img {
+  transform: scale(1.04);
 }
 
 .er {
@@ -1154,13 +1200,14 @@ select {
 }
 
 @media (max-width: 900px) {
+
   .sg,
   .sg.f {
     grid-template-columns: 1fr 1fr;
   }
 
   .gal {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .paper {
@@ -1169,13 +1216,19 @@ select {
 }
 
 @media (max-width: 700px) {
+
   .sg,
   .sg.f {
+    grid-template-columns: 1fr;
+  }
+
+  .gal {
     grid-template-columns: 1fr;
   }
 }
 
 @media print {
+
   header,
   footer,
   .nopr {
@@ -1655,7 +1708,7 @@ option {
     inset: 24px 18px -24px -24px;
   }
 
-  .frame > div:before {
+  .frame>div:before {
     font-size: 130px;
   }
 }
@@ -1920,5 +1973,132 @@ option {
 
   .proj .arr {
     font-size: 17px;
+  }
+}
+
+/* FinTrack screenshot gallery */
+
+.gal .gallery-item {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.gal .gallery-item:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.gal .gallery-image-button {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.gal .gallery-image-button img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.gal .gallery-item:hover .gallery-image-button img {
+  transform: scale(1.04);
+}
+
+/* Full-screen image preview */
+
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px 24px;
+  background: rgba(0, 0, 0, 0.94);
+  backdrop-filter: blur(12px);
+  animation: lightboxFade 0.25s ease;
+}
+
+.lightbox-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 24px;
+  right: 30px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: rotate(90deg);
+}
+
+@keyframes lightboxFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .image-lightbox {
+    padding: 60px 12px 20px;
+  }
+
+  .lightbox-content img {
+    max-height: 80vh;
+  }
+
+  .lightbox-close {
+    top: 16px;
+    right: 16px;
   }
 }
