@@ -6,7 +6,7 @@ export const projectFilters = [
   { id: "all", label: "All Projects" },
   { id: "mobile", label: "Mobile Apps" },
   { id: "web", label: "Web Development" },
-  { id: "int", label: "Integrations" },
+  // { id: "int", label: "Integrations" },
 ];
 
 export const projects = [
