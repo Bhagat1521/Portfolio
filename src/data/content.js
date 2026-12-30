@@ -1,9 +1,10 @@
+
 export const about = {
   label: "01 / About",
   title: "Building meaningful digital experiences.",
   paragraphs: [
-    "I'm a Software Developer currently working on production-grade healthcare mobile applications using React Native, JavaScript, and TypeScript. My work involves developing mobile features, integrating backend APIs, managing application state, and connecting applications with external devices and SDKs.",
-    "I'm Bhagat Shinde, passionate about building reliable, intuitive, and high-performance applications. I enjoy understanding requirements, developing reusable components, solving technical challenges, and improving application performance. Alongside my professional work, I'm also building full-stack applications using React, Node.js, Express.js, and MongoDB."
+    "I'm a Full Stack Developer with professional experience building web and mobile applications using JavaScript, React.js, React Native, Node.js, and Express.js. My work includes developing responsive interfaces, integrating RESTful APIs, managing application data, and implementing authentication.",
+    "I have worked on healthcare applications, financial management solutions, and offline-first mobile application development. I enjoy building reusable components, solving technical challenges, improving application performance, and creating reliable user experiences."
   ],
   stats: [
     { value: "1+", label: "Years of professional experience" },
@@ -35,37 +36,37 @@ export const skillCategories = [
     title: "Mobile Development",
     text: "Building cross-platform mobile applications with a focus on Android.",
     icon: "phone",
-    tags: ["React Native", "JavaScript", "TypeScript", "React Navigation", "Redux Toolkit", "Android"],
+    tags: ["React Native", "JavaScript", "React Navigation", "React Hooks", "Android"],
   },
   {
     title: "Web Development",
     text: "Developing responsive web applications with reusable components.",
     icon: "web",
-    tags: ["React", "JavaScript", "HTML5", "CSS3", "React Router", "Responsive UI"],
+    tags: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive UI", "Reusable Components"],
   },
   {
     title: "Backend & APIs",
     text: "Developing backend services and integrating REST APIs.",
     icon: "api",
-    tags: ["Node.js", "Express.js", "REST APIs", "Axios", "JWT Authentication"],
+    tags: ["Node.js", "Express.js", "REST APIs", "Axios", "CRUD Operations"],
   },
   {
-    title: "Database & State Management",
-    text: "Managing application data and maintaining predictable application state.",
+    title: "Database Management",
+    text: "Working with relational and NoSQL databases for application data.",
     icon: "tools",
-    tags: ["Redux Toolkit", "MongoDB", "PostgreSQL", "SQLite", "AsyncStorage"],
+    tags: ["MySQL", "PostgreSQL", "SQLite", "MongoDB"],
   },
   {
-    title: "Advanced Integrations",
-    text: "Connecting mobile applications with external devices and native SDKs.",
+    title: "Authentication & State Management",
+    text: "Managing application state and implementing secure access workflows.",
     icon: "integrations",
-    tags: ["Bluetooth Low Energy", "Kotlin", "Android Native Modules", "Medical Device SDKs", "QR Scanning"],
+    tags: ["Redux", "Redux Toolkit", "Context API", "JWT", "Google OAuth", "Role-Based Access"],
   },
   {
-    title: "Development Workflow",
-    text: "Taking application features from requirements through implementation and release.",
+    title: "Development Tools",
+    text: "Using development and testing tools throughout the application lifecycle.",
     icon: "workflow",
-    tags: ["Requirement Analysis", "Development", "Testing", "Debugging", "Optimization", "Deployment"],
+    tags: ["Git", "GitHub", "Postman", "VS Code", "Android Studio", "Firebase", "Jest"],
     arrows: true,
   },
 ];
@@ -73,35 +74,33 @@ export const skillCategories = [
 export const experience = [
   {
     title: "Software Developer",
-    company: "",
+    company: "eHealth Tech Systems",
     dates: "Nov 2025 – Present",
-    meta: "Nov 2025 – Present",
+    meta: "eHealth Tech Systems · Nov 2025 – Present",
     bullets: [
-      "Developing and maintaining production-grade healthcare mobile applications using React Native, JavaScript, TypeScript, and Redux Toolkit.",
-      "Building reusable mobile components and implementing workflows for patient registration, profile management, lab bookings, preventive health checkups, and reporting.",
-      "Integrating REST APIs using Axios and managing application data through Redux Toolkit.",
-      "Implementing authentication workflows, form validation, API error handling, and secure session management.",
-      "Integrating healthcare devices and external SDKs, including Bluetooth Low Energy devices, ECG, spirometer, and QR scanning workflows.",
-      "Working with Kotlin and Android native modules to integrate native SDKs into React Native applications.",
-      "Improving application performance through API call optimization, data caching, state reuse, and efficient screen rendering.",
-      "Working on offline application capabilities using SQLite and local data storage with future synchronization support.",
-      "Collaborating with development and QA teams to troubleshoot issues, test features, and maintain application stability.",
+      "Develop and maintain healthcare mobile applications using React Native, JavaScript, Redux Toolkit, and REST APIs.",
+      "Build reusable and responsive UI components and implement cross-platform features optimized for Android.",
+      "Integrate healthcare devices using Bluetooth Low Energy (BLE) and device-specific SDKs for automated health data collection.",
+      "Integrate backend services using Node.js, Express.js, and PostgreSQL for patient management, appointments, and healthcare workflows.",
+      "Implement secure authentication, role-based authorization, data validation, and error handling.",
+      "Optimize API calls and Redux state management to reduce unnecessary network requests and improve application responsiveness.",
+      "Implement lazy loading to improve screen loading performance.",
+      "Work on offline healthcare application features using SQLite, NetInfo, and Google Authenticator for local data storage, connectivity detection, and secure authentication.",
     ],
-    tags: ["React Native", "JavaScript", "TypeScript", "Redux Toolkit", "REST APIs", "BLE", "SQLite", "Kotlin"],
+    tags: ["React Native", "JavaScript", "Redux Toolkit", "REST APIs", "BLE", "PostgreSQL", "SQLite", "NetInfo"],
   },
   {
     title: "Full Stack Developer Intern",
-    company: "",
+    company: "eHealth Tech Systems",
     dates: "Aug 2025 – Oct 2025",
-    meta: "Aug 2025 – Oct 2025",
+    meta: "eHealth Tech Systems · Aug 2025 – Oct 2025",
     bullets: [
-      "Developed and integrated RESTful APIs for user and data management.",
-      "Worked on frontend and backend features using modern JavaScript technologies.",
-      "Implemented CRUD operations, backend validation, and API integrations.",
-      "Participated in debugging, testing, and application deployment.",
-      "Gained practical experience with collaborative development and software development lifecycle practices.",
+      "Developed and consumed RESTful APIs for user and data management systems, implementing CRUD operations and backend validation.",
+      "Assisted in frontend and backend feature development using modern web technologies and frameworks.",
+      "Participated in application debugging, testing, and deployment processes for production applications.",
+      "Gained practical experience with the software development lifecycle and collaborative Agile development practices.",
     ],
-    tags: ["JavaScript", "React", "Node.js", "REST APIs", "CRUD", "Full Stack"],
+    tags: ["JavaScript", "React", "Node.js", "Express.js", "REST APIs", "CRUD"],
   },
 ];
 
@@ -117,17 +116,29 @@ export const education = [
 
 export const resumeProjects = [
   {
-    title: "Food Delivery Application",
-    meta: "Full Stack Project",
-    stack: "React Native, Node.js, Express.js, MongoDB, JWT Authentication, REST APIs",
+    title: "FinTrack – Financial Tracking & Management Application",
+    meta: "Full Stack Project | Web & Android Mobile Application",
+    stack: "React.js, React Native, JavaScript, Node.js, MongoDB, Express.js, REST APIs, JWT, Google OAuth, Recharts",
     bullets: [
-      "Designed and developed a complete full-stack food delivery platform from scratch",
-      "Implemented secure user authentication and authorization using JWT Authentication",
-      "Developed restaurant listing, menu browsing, cart management, and order processing functionalities",
-      "Built scalable RESTful backend APIs using Node.js and Express.js with modular architecture",
-      "Managed user, product, restaurant, and order data using MongoDB with efficient schema design",
-      "Performed comprehensive API testing and validation using Postman",
-      "Followed modular architecture, reusable component development, and scalable coding practices",
+      "Developed a cross-platform financial management application to help users track income, expenses, transactions, and overall financial status.",
+      "Built interactive dashboards with financial summaries, cash flow insights, and category-wise spending analytics.",
+      "Implemented income, expense, and transaction management with CRUD operations, search, and filtering.",
+      "Integrated REST APIs and secure authentication using JWT and Google OAuth.",
+      "Used MongoDB for storing and managing application data.",
+      "Deployed the web frontend on Netlify and backend on Render.",
+    ],
+  },
+  {
+    title: "Field Visit Tracker – Offline-First Field Operations Application",
+    meta: "React Native Mobile Application",
+    stack: "React Native, JavaScript (ES6+), SQLite, React Native Nitro SQLite, React Native NetInfo, React Hooks, React Native CLI, Jest",
+    bullets: [
+      "Developed an offline-first mobile application for recording and managing customer field visits, including customer details, visit locations, contact information, and notes.",
+      "Implemented local data persistence using SQLite to store and retrieve field visit records without requiring internet connectivity.",
+      "Integrated React Native NetInfo to monitor network connectivity and automatically trigger synchronization when internet access is restored.",
+      "Implemented data synchronization workflows with pending and synced statuses, manual synchronization, and automatic retry mechanisms using exponential backoff.",
+      "Implemented error handling, unique record identifiers, and idempotent synchronization logic to improve data reliability and prevent duplicate synchronization receipts.",
+      "Developed reusable UI components and modular application architecture using React Native and React Hooks.",
     ],
   },
 ];
@@ -180,38 +191,35 @@ export const inquiryTypes = [
 
 export const resume = {
   summary:
-    "React Native and Full Stack Developer with expertise in building scalable healthcare and service-based mobile applications. Proficient in React Native, JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, REST API integration, Redux Toolkit, and JWT Authentication. Experienced in developing production-grade cross-platform mobile applications, implementing secure authentication systems, integrating backend services, optimizing application performance, and architecting reusable component libraries. Strong understanding of software development lifecycle, debugging, testing, state management, and responsive mobile UI development with a focus on maintainable, user-centric solutions.",
+    "Full Stack Developer with professional experience in developing web and mobile applications using JavaScript, React.js, React Native, Node.js, and Express.js. Skilled in frontend development, responsive UI design, RESTful API development, database integration, authentication, and application debugging. Experienced in building healthcare applications and financial management solutions, implementing CRUD operations, and integrating backend services. Strong understanding of application development, API integration, performance optimization, and reusable component architecture.",
   skillGroups: [
     {
-      label: "Mobile & Frontend",
-      items:
-        "React Native, JavaScript (ES6+), TypeScript, HTML5, CSS3, Responsive UI Development, Cross-Platform Mobile Development, Reusable Component Architecture",
+      label: "Frontend Development",
+      items: "HTML5, CSS3, JavaScript (ES6+), React.js, React Native, Responsive UI Development, Reusable Components",
     },
     {
-      label: "State Management & Navigation",
+      label: "Backend Development",
+      items: "Node.js, Express.js, RESTful APIs, API Development, API Integration, CRUD Operations, Axios",
+    },
+    {
+      label: "Database Management",
+      items: "MySQL, PostgreSQL, SQLite, SQL Fundamentals, MongoDB",
+    },
+    {
+      label: "Authentication & Security",
+      items: "JWT Authentication, Google OAuth, Authentication, Authorization, Role-Based Access Control",
+    },
+    {
+      label: "State Management",
       items: "Redux, Redux Toolkit, Context API, React Navigation",
-    },
-    {
-      label: "Backend & APIs",
-      items:
-        "Node.js, Express.js, RESTful APIs, API Development, API Integration, Axios, JWT Authentication, Authentication & Authorization",
-    },
-    {
-      label: "Database",
-      items: "MongoDB, PostgreSQL, MySQL",
-    },
-    {
-      label: "Mobile & Device Integration",
-      items: "Android, Bluetooth Low Energy (BLE), Hardware/Device Integration",
     },
     {
       label: "Development Tools",
       items: "Git, GitHub, Postman, VS Code, Android Studio, Firebase",
     },
     {
-      label: "Core Engineering",
-      items:
-        "CRUD Operations, Secure Authentication, State Management, Performance Optimization, API Testing, Error Handling, Debugging, Code Review, Agile Development",
+      label: "Core Competencies",
+      items: "Application Development, Debugging, Error Handling, API Testing, Data Validation, Performance Optimization",
     },
   ],
 };

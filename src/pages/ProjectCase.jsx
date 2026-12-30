@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import usePageTitle from "../hooks/usePageTitle";
@@ -85,12 +86,13 @@ function Gallery() {
   );
 }
 
-
 export default function ProjectCase() {
   const { slug } = useParams();
   const project = getProject(slug);
 
-  usePageTitle(project ? `${project.title} — ${site.name}` : `Project — ${site.name}`);
+  usePageTitle(
+    project ? `${project.title} — ${site.name}` : `Project — ${site.name}`
+  );
 
   if (!project) {
     return (
@@ -98,14 +100,17 @@ export default function ProjectCase() {
         <div className="wrap cs">
           <div className="pgh">
             <h2>Project not found</h2>
-            <p className="missing">That case study isn’t in this portfolio yet.</p>
+            <p className="missing">
+              That case study isn’t in this portfolio yet.
+            </p>
           </div>
-          <Link className="btn g" to="/#projects">Back to projects</Link>
+          <Link className="btn g" to="/#projects">
+            Back to projects
+          </Link>
         </div>
       </section>
     );
   }
-
 
   const related = getRelatedProjects(project.slug);
 
@@ -175,32 +180,35 @@ export default function ProjectCase() {
         <p>{PLACEHOLDER_DETAIL}</p>
       ),
     },
-    {
-      title: "Screenshots and gallery",
-      body: <Gallery />,
-    },
+    ...(project.gallery
+      ? [
+          {
+            title: "Screenshots and gallery",
+            body: <Gallery />,
+          },
+        ]
+      : []),
     {
       title: "Outcomes",
       body: <p>{project.outcomes || "No verified outcomes added yet."}</p>,
     },
     ...(related.length > 0
       ? [
-        {
-          title: "Related projects",
-          body: (
-            <ul>
-              {related.map((item) => (
-                <li key={item.slug}>
-                  <Link to={`/projects/${item.slug}`}>{item.title}</Link>
-                </li>
-              ))}
-            </ul>
-          ),
-        },
-      ]
+          {
+            title: "Related projects",
+            body: (
+              <ul>
+                {related.map((item) => (
+                  <li key={item.slug}>
+                    <Link to={`/projects/${item.slug}`}>{item.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            ),
+          },
+        ]
       : []),
   ];
-
 
   return (
     <section className="pg" id="case">
@@ -209,15 +217,21 @@ export default function ProjectCase() {
           <span className="tagx">{project.label}</span>
           <h2>{project.title}</h2>
         </div>
+
         {sections.map((section) => (
           <div key={section.title}>
             <h3>{section.title}</h3>
             {section.body}
           </div>
         ))}
+
         <div className="cta">
-          <Link className="btn g" to="/#projects">Back to projects</Link>
-          <Link className="btn p" to="/#contact">Get in touch</Link>
+          <Link className="btn g" to="/#projects">
+            Back to projects
+          </Link>
+          <Link className="btn p" to="/#contact">
+            Get in touch
+          </Link>
         </div>
       </div>
     </section>
