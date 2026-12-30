@@ -1,3 +1,4 @@
+import dashboardImage from "../assets/dashboard.png";
 
 export const PLACEHOLDER_DETAIL = "Placeholder — add verified details here.";
 
@@ -13,6 +14,7 @@ export const projects = [
     slug: "fintrack",
     title: "FinTrack – Personal Finance Management",
     categories: ["web"],
+    cover: dashboardImage,
     preview: "bar",
     tone: "b",
     tag: "Featured · Personal project",
